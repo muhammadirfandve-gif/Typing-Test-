@@ -1,0 +1,5 @@
+{
+  "name": "3-Word Typing Trainer",
+  "description": "A clean and simple typing practice web app. Improve your speed and accuracy by typing three random words at a time and tracking your performance with stats like WPM, accuracy, and time taken.",
+  "requestFramePermissions": []
+}
